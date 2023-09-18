@@ -1,5 +1,5 @@
-include "../node_modules/circomlib/circuits/bitify.circom";
-include "../node_modules/circomlib/circuits/sha256/sha256.circom";
+include "../node_modules/@tornado/circomlib/circuits/bitify.circom";
+include "../node_modules/@tornado/circomlib/circuits/sha256/sha256.circom";
 
 // Computes a SHA256 hash of all inputs packed into a byte array
 // Field elements are padded to 256 bits with zeroes

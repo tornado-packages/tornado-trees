@@ -1,7 +1,7 @@
 const crypto = require('crypto')
 const ethers = require('ethers')
 const BigNumber = ethers.BigNumber
-const { poseidon } = require('circomlib')
+const { poseidon } = require('@tornado/circomlib')
 
 const poseidonHash = (items) => BigNumber.from(poseidon(items).toString())
 
